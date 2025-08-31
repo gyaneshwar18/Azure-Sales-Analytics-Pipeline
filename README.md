@@ -55,14 +55,6 @@ This model can be connected to Power BI or Databricks dashboards for business re
 
 ---
 
-## 🔍 Why This Project Matters
-
-- Covers real-world challenges like **incremental loading** and **SCD handling**
-- Uses **best practices in data lakehouse architecture**
-- Demonstrates **governance** with Unity Catalog
-- Ideal for showcasing in **data engineering interviews or portfolios**
-
----
 
 ## 🧱 Tools & Technologies
 
